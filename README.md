@@ -86,4 +86,4 @@ Phasing uses the shared autosomal SNP intersection. Switch errors divide by asse
 
 Public data and resource links are in [config/resources.tsv](config/resources.tsv). The STR catalog is `polymorphic_repeats.hg38.bed`, version 0.0.2, with 171,146 loci. Complete result tables accompany the manuscript in **Additional file 2**. Raw reads, alignments, variant calls and exact read-ID lists are external inputs; reproduce the original subsets using their original IDs.
 
-Project code is distributed under the [MIT License](LICENSE), copyright (c) 2026 Yingqi Wang. The upstream context in `workflows/happy_bcftools_sort.patch` retains its BSD-2-Clause notice. External software and datasets retain their own terms.
+Project code is available under the [MIT License](LICENSE). The upstream context in `workflows/happy_bcftools_sort.patch` retains its BSD-2-Clause notice. External software and datasets retain their own terms.
