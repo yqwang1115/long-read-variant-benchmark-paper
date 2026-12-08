@@ -1,0 +1,13 @@
+resource	identifier	url
+CycloneSEQ	CNP0010497; CNS1627232; CNX1434007; CNR1668107–CNR1668140	https://doi.org/10.26036/CNP0010497
+ONT	giab_2025.01/HG002/PAW70337	https://ont-open-data.s3.amazonaws.com/giab_2025.01/basecalling/sup/HG002/PAW70337/calls.sorted.bam
+HiFi rep1	Revio 2024Q4 HG002_rep1	https://downloads.pacbcloud.com/public/revio/2024Q4/WGS/GIAB_trio/HG002_rep1/analysis/GRCh38.m84039_241001_220042_s2.hifi_reads.bc2018.bam
+HiFi rep2	Revio 2024Q4 HG002_rep2	https://downloads.pacbcloud.com/public/revio/2024Q4/WGS/GIAB_trio/HG002_rep2/analysis/GRCh38.m84039_241002_040926_s1.hifi_reads.bc2024.bam
+Small-variant truth	GIAB v5.0q HG002 GRCh38	https://ftp.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/
+Whole-genome SV truth	GIAB HG002 v5.0q GRCh38 structural-variant benchmark	https://ftp.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/
+CMRG SV truth	v0.01	https://ftp.ncbi.nlm.nih.gov/giab/ftp/data/AshkenazimTrio/analysis/NIST_HG002_medical_genes_SV_benchmark_v0.01/
+Personalized reference	HG002 v1.2	https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/hg002v1.2.fasta.gz
+Personalized reference resources	HG002 v1.2 exclusions and heterozygous alleles	https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/polishing/HG002/v1.2/benchmark/resources/hg002v1.2.resources.tar.gz
+STR catalog	polymorphic_repeats.hg38.bed; 171146 GRCh38 loci; version 0.0.2	https://doi.org/10.5281/zenodo.8329210
+ONT Clair3 R1041 model	r1041_e82_400bps_sup_v500	https://cdn.oxfordnanoportal.com/software/analysis/models/clair3/r1041_e82_400bps_sup_v500.tar.gz
+xTea repeat resources	rep_lib_annotation and consensus_mask_lrd	https://github.com/parklab/xTea/tree/xTea_long_release_v0.1.0

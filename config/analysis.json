@@ -1,0 +1,24 @@
+{
+  "sample": "HG002",
+  "whole_genome_truth": "GIAB v5.0q / GRCh38",
+  "regional_SV_truth": "CMRG SV v0.01",
+  "comparison_depths": [10, 30, 50],
+  "depths": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 90],
+  "alignment": {
+    "minimap2": {"CycloneSEQ": "map-ont", "ONT": "map-ont", "HiFi": "map-hifi"},
+    "winnowmap": {"CycloneSEQ": "map-ont", "ONT": "map-ont", "HiFi": "map-pb"}
+  },
+  "clair3": {
+    "CycloneSEQ": {"platform": "ont", "model": "r941_prom_sup_g5014", "indel_min_af": 0.15, "var_pct_full": 0.7, "ref_pct_full": 0.1, "var_pct_phasing": 0.8},
+    "ONT": {"platform": "ont", "model": "r1041_e82_400bps_sup_v500", "indel_min_af": 0.15, "var_pct_full": 0.7, "ref_pct_full": 0.1, "var_pct_phasing": 0.8},
+    "HiFi": {"platform": "hifi", "model": "hifi_revio", "indel_min_af": 0.08, "var_pct_full": 0.3, "ref_pct_full": 0.3, "var_pct_phasing": 0.7}
+  },
+  "cutesv": {
+    "CycloneSEQ": {"max_cluster_bias_INS": 100, "diff_ratio_merging_INS": 0.3, "max_cluster_bias_DEL": 100, "diff_ratio_merging_DEL": 0.3},
+    "ONT": {"max_cluster_bias_INS": 100, "diff_ratio_merging_INS": 0.3, "max_cluster_bias_DEL": 100, "diff_ratio_merging_DEL": 0.3},
+    "HiFi": {"max_cluster_bias_INS": 1000, "diff_ratio_merging_INS": 0.9, "max_cluster_bias_DEL": 1000, "diff_ratio_merging_DEL": 0.5}
+  },
+  "cutesv_support_depth": {"5": 2, "10": 3, "15": 5, "20": 7, "25": 8},
+  "sniffles_tuning": {"50x_auto_multipliers": [0.05, 0.1, 0.15], "50x_mapq": [10, 20, 30], "paired_depths": [10, 30, 50], "paired_multiplier": 0.1, "paired_mapq": [10, 20]},
+  "phasing": {"Clair3": "1.0.4", "LongPhase": "2.0.2", "WhatsHap": "2.8", "conditions": 18, "common_snps": 1905464, "SV_denominator": "output heterozygotes"}
+}

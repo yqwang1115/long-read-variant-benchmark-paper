@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+bin/
+results/
+work/
+*.bam
+*.bai
+*.cram
+*.crai
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+release_artifacts/
+.mplconfig/
+.pytest_cache/

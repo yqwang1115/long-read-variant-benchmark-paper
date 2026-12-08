@@ -1,0 +1,15 @@
+# Core environment for the counters and Python analysis scripts.
+# Install production calling tools in separate environments.
+name: hg002-reviewer-analysis
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11.15
+  - numpy=2.4.6
+  - pysam=0.24.0
+  - htslib=1.23.1
+  - samtools=1.23.1
+  - cxx-compiler
+  - make
+  - pkg-config

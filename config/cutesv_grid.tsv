@@ -1,0 +1,15 @@
+run_id	profile	min_support	min_mapq	max_cluster_bias_INS	diff_ratio_merging_INS	max_cluster_bias_DEL	diff_ratio_merging_DEL	experiment_group	note
+R2_01_baseline_s5_q20	ONT_like	5	20	100	0.3	100	0.3	baseline	re-run first-round best setting for standalone round2 comparison
+R2_02_support_s3_q20	ONT_like	3	20	100	0.3	100	0.3	support_finetune	lower support around ONT-like best
+R2_03_support_s4_q20	ONT_like	4	20	100	0.3	100	0.3	support_finetune	lower support around ONT-like best
+R2_04_support_s6_q20	ONT_like	6	20	100	0.3	100	0.3	support_finetune	higher support around ONT-like best
+R2_05_support_s8_q20	ONT_like	8	20	100	0.3	100	0.3	support_finetune	higher support around ONT-like best
+R2_06_bias_50_50_q20	ONT_like	5	20	50	0.3	50	0.3	bias_linked	tighter linked INS and DEL cluster bias
+R2_07_bias_200_200_q20	ONT_like	5	20	200	0.3	200	0.3	bias_linked	relaxed linked INS and DEL cluster bias
+R2_08_ratio_0p2_0p2_q20	ONT_like	5	20	100	0.2	100	0.2	ratio_linked	tighter linked INS and DEL merge ratio
+R2_09_ratio_0p4_0p4_q20	ONT_like	5	20	100	0.4	100	0.4	ratio_linked	relaxed linked INS and DEL merge ratio
+R2_10_asym_INS50_DEL100_q20	ONT_like	5	20	50	0.3	100	0.3	asymmetric_bias	tighter INS bias only
+R2_11_asym_INS100_DEL50_q20	ONT_like	5	20	100	0.3	50	0.3	asymmetric_bias	tighter DEL bias only
+R2_12_asym_INS200_DEL100_q20	ONT_like	5	20	200	0.3	100	0.3	asymmetric_bias	relaxed INS bias only
+R2_13_asym_INS100_DEL200_q20	ONT_like	5	20	100	0.3	200	0.3	asymmetric_bias	relaxed DEL bias only
+R2_14_mapq_s5_q10	ONT_like	5	10	100	0.3	100	0.3	mapq_sensitivity	q10 sensitivity check at first-round best setting
